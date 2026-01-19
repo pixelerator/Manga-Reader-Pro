@@ -1,45 +1,48 @@
 # Quick Start
 
-Get up and running with MangaReader Pro in 15 minutes.
+Get your manga site running in 15 minutes!
 
-## 1. Install (2 minutes)
+## Step 1: Install (3 minutes)
 
-Visit `http://yourdomain.com/install.php` and follow the web installer.
+1. Go to `http://yourdomain.com/install.php`
+2. Follow the installer
+3. Choose your password
 
-Default login: `admin@example.com` / `password`
+## Step 2: Login (1 minute)
 
-## 2. Change Password (1 minute)
+1. Go to `http://yourdomain.com/admin`
+2. Use your email and password
 
-1. Login to admin panel
-2. Click your profile (top right)
-3. Change password
-4. Save
+## Step 3: Change Password (1 minute)
 
-## 3. Configure Site (2 minutes)
+1. Click your profile (top right)
+2. Click "Settings"
+3. Change to a strong password
+
+## Step 4: Update Site (2 minutes)
 
 1. Go to **Settings**
-2. Update:
-   - Site title
-   - Site description
-   - Contact email
-   - Social links
+2. Update site name and description
+3. Save
 
-## 4. Add Your First Manga (5 minutes)
+## Step 5: Choose Theme (1 minute)
 
-1. Go to **Manga → Mangas**
-2. Click **New Manga**
-3. Fill in:
-   - Title
-   - Author/Artist
-   - Description
-   - Cover image URL
+1. Go to **Themes**
+2. Click **Use This Theme** on your favorite
+3. Done!
+
+## Step 6: Add Your First Manga (5 minutes)
+
+1. Go to **Manga** → **Mangas**
+2. Click **+ Add New Manga**
+3. Fill in title, author, description, cover image
 4. Save
 
-## 5. Add Chapters (5 minutes)
+## Step 7: Add Chapters (2 minutes)
 
 1. Click your manga
 2. Go to **Chapters**
-3. Click **New Chapter**
+3. Click **+ Add Chapter**
 4. Upload images
 5. Save
 
@@ -47,14 +50,14 @@ Default login: `admin@example.com` / `password`
 
 ## You're Done! 🎉
 
-Your manga reading platform is ready!
+Your manga site is live and ready!
 
-**Next steps:**
+**What's next?**
 - Add more manga
-- Customize theme
-- Write blog posts
-- Invite users
+- Change theme colors
+- Create an about page
+- Share with friends
 
 ---
 
-[← Back to Documentation](../README.md) | [Full Installation Guide →](installation.md)
+[← Back to Documentation](../README.md) | [Installation Guide →](installation.md)

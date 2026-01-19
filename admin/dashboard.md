@@ -1,49 +1,61 @@
 # Admin Dashboard
 
-Overview of the MangaReader Pro admin panel.
+Welcome to your site's control center!
+
+## What You Can Do Here
+
+Everything for managing your manga site is in the left menu:
+
+- **Dashboard** - Overview of your site
+- **Manga** - Add, edit, delete manga
+- **Users** - Manage who can access your site
+- **Themes** - Change site design
+- **Settings** - Configure your site
+- **Media** - Upload and manage images
+
+---
 
 ## Dashboard Overview
 
-The main dashboard shows:
-- Total manga count
-- Recent activity
-- User statistics
-- System status
-- Quick actions
+When you login, you see:
 
-## Main Menu
-
-- **Dashboard** - Home/overview
-- **Manga** - Manage manga, chapters, images
-- **CMS** - Pages, posts, categories
-- **Users** - User management
-- **Themes** - Theme selection and customization
-- **Settings** - System configuration
-- **Media** - Media library
+- 📊 Total manga count
+- 📖 Total chapters
+- 👥 Total users
+- 📈 How many people visited
 
 ---
 
-## Dashboard Widgets
+## Quick Actions
 
-### Statistics
-- Total manga
-- Total chapters
-- Total users
-- Total views
+From the dashboard, you can quickly:
 
-### Recent Activity
-- Latest uploads
-- User actions
-- System updates
-
-### Quick Actions
-- Add new manga
-- Create new post
-- Add new user
-- Configure settings
+- ➕ Add new manga
+- 👤 Create new user
+- ⚙️ Change settings
+- 🎨 Pick a theme
 
 ---
 
-See [Full Admin Guide](admin/dashboard.md)
+## Your Profile (Top Right)
 
-[← Back to Documentation](../README.md)
+Click the button in the top right to:
+
+- View your profile
+- Change password
+- Logout
+
+---
+
+## Left Menu
+
+All your tools are in the left sidebar. Click any section to:
+
+- Manage manga and chapters
+- Add users
+- Change themes
+- Update settings
+
+---
+
+[← Back to Documentation](../README.md) | [Manga Management →](manga-management.md)

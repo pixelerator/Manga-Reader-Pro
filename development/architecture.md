@@ -1,80 +1,96 @@
-# Development Guide
+# For Developers
 
-Get started with MangaReader Pro development.
+Information for developers who want to work with MangaReader Pro code.
 
-## Technology Stack
+## Technology Used
 
-- **Backend**: Laravel 11
-- **Frontend**: Vue.js 3
-- **Database**: MySQL 8.0
-- **Styling**: Tailwind CSS
-- **Build**: Vite
+MangaReader Pro is built with:
+
+- **Backend** - Laravel (PHP framework)
+- **Frontend** - Vue.js (JavaScript)
+- **Database** - MySQL
+- **Styling** - Tailwind CSS
+- **Build Tool** - Vite
 
 ---
 
-## Setting Up Development
+## Folder Structure
 
-### Prerequisites
-- PHP 8.2+
-- MySQL 8.0+
-- Node.js 18+
-- Composer
-- Git
+```
+app/
+  ├── Controllers/     - Handle user actions
+  ├── Models/          - Database tables
+  └── Services/        - Business logic
 
-### Clone & Setup
+resources/
+  ├── js/              - Vue.js pages
+  ├── views/           - HTML templates
+  └── css/             - Styles
 
-```bash
-git clone <repo-url> manga-studio
-cd manga-studio
-
-# Install dependencies
-composer install
-npm install
-
-# Setup environment
-cp .env.example .env
-php artisan key:generate
-
-# Database
-php artisan migrate:fresh --seed
-
-# Build assets
-npm run build
+database/
+  ├── migrations/      - Database changes
+  └── seeders/         - Sample data
 ```
 
-### Development Server
+---
 
-```bash
-php artisan serve
-```
+## Getting Started
+
+1. **Clone the repo**
+   ```bash
+   git clone https://github.com/yourusername/mangareader-pro.git
+   cd mangareader-pro
+   ```
+
+2. **Install dependencies**
+   ```bash
+   composer install
+   npm install
+   ```
+
+3. **Setup environment**
+   ```bash
+   cp .env.example .env
+   php artisan key:generate
+   ```
+
+4. **Setup database**
+   ```bash
+   php artisan migrate:fresh --seed
+   ```
+
+5. **Run development server**
+   ```bash
+   php artisan serve
+   ```
 
 Visit: http://localhost:8000
 
 ---
 
-## File Structure
+## Common Commands
 
-```
-app/
-├── Http/Controllers/    # Controller classes
-├── Models/              # Eloquent models
-└── Services/            # Business logic
+```bash
+# Run tests
+php artisan test
 
-resources/
-├── js/                  # Vue.js components
-├── views/               # Blade templates
-└── css/                 # Stylesheets
+# Build for production
+npm run build
 
-database/
-├── migrations/          # Schema changes
-└── seeders/             # Sample data
+# Check code style
+composer lint
 ```
 
 ---
 
 ## Contributing
 
-See [Contributing Guide](development/contributing.md)
+Found a bug? Want to add a feature?
+
+1. Fork the repo
+2. Create a branch
+3. Make your changes
+4. Submit a pull request
 
 ---
 

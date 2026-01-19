@@ -1,64 +1,77 @@
-# API Overview
+# API Documentation
 
-Complete guide to MangaReader Pro REST API.
+For developers who want to connect to MangaReader Pro.
 
-## Authentication
+## What is the API?
 
-All API endpoints require session authentication.
+The API lets developers get manga data and control your site with code.
 
-```javascript
-// Example: Fetch with credentials
-fetch('/api/mangas', {
-  credentials: 'include'  // Include session cookies
-})
-```
+For example:
+- Get list of all manga
+- Search for manga
+- Get chapter details
+- Create new manga (if authorized)
 
 ---
 
-## Base URL
+## How to Use
 
+All API requests need to include your session authentication.
+
+**Base URL:**
 ```
 http://yourdomain.com/api/
+```
+
+**Example request:**
+```javascript
+fetch('http://yourdomain.com/api/mangas', {
+  credentials: 'include'  // Important: include session cookies
+})
 ```
 
 ---
 
 ## Response Format
 
-All responses are JSON:
+All responses return JSON data:
 
 ```json
 {
-  "data": [...],
-  "total": 100,
-  "current_page": 1,
-  "last_page": 5
+  "data": [
+    {
+      "id": 1,
+      "title": "Manga Name",
+      "author": "Author Name"
+    }
+  ],
+  "total": 100
 }
 ```
 
 ---
 
-## Error Handling
+## Error Messages
 
-Errors return appropriate HTTP status codes:
+If something goes wrong:
 
-- **200** - Success
+- **200** - Success! ✅
 - **400** - Bad request
-- **401** - Unauthorized
-- **403** - Forbidden (demo mode)
+- **401** - Not logged in
+- **403** - Not allowed (demo mode)
 - **404** - Not found
-- **422** - Validation error
 - **500** - Server error
 
 ---
 
 ## Rate Limiting
 
-- 100 requests per minute per IP
-- Configurable in `.env`
+To prevent abuse, you can make 100 requests per minute.
 
 ---
 
-See [Detailed API Reference](api/endpoints.md)
+## Need More Details?
+
+See [Full API Reference](endpoints.md)
 
 [← Back to Documentation](../README.md)

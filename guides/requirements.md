@@ -1,69 +1,44 @@
-# System Requirements
+# What You Need
 
-Verify your server meets the minimum requirements for MangaReader Pro.
+Basic requirements to run MangaReader Pro.
 
-## Minimum Server Requirements
+## Hosting Requirements
 
-| Component | Minimum | Recommended |
-|-----------|---------|-------------|
-| **PHP** | 8.2 | 8.3+ |
-| **MySQL** | 8.0 | 8.0.35+ |
-| **RAM** | 512 MB | 2 GB+ |
-| **Disk Space** | 500 MB | 2 GB+ |
-| **Composer** | 2.0 | 2.4+ |
+Your hosting needs to have:
 
----
+- PHP 8.0 or newer
+- MySQL database (your hosting should provide this)
+- At least 500 MB of storage space
 
-## PHP Extensions
-
-Required extensions (automatically checked by installer):
-
-- ✅ OpenSSL
-- ✅ PDO MySQL
-- ✅ Mbstring
-- ✅ Tokenizer
-- ✅ XML
-- ✅ Ctype
-- ✅ JSON
-- ✅ BCMath
-- ✅ Fileinfo
-- ✅ GD (images)
-- ✅ ZIP
+That's it! Most modern web hosting has these.
 
 ---
 
-## File Permissions
+## Browser Compatibility
 
-Required permissions on Linux/macOS:
+Works on all modern browsers:
 
-```bash
-chmod 775 storage/
-chmod 775 bootstrap/cache/
-```
+- Chrome
+- Firefox
+- Safari
+- Edge
+- Opera
 
----
-
-## Browser Support
-
-| Browser | Version | Support |
-|---------|---------|---------|
-| Chrome | 90+ | ✅ Full |
-| Firefox | 88+ | ✅ Full |
-| Safari | 14+ | ✅ Full |
-| Edge | 90+ | ✅ Full |
-| Opera | 76+ | ✅ Full |
+Works on phones and tablets too! 📱
 
 ---
 
-## Storage & Bandwidth
+## How Much Space Do I Need?
 
-- **Minimum disk**: 500 MB
-- **Per 100 manga**: ~50 MB
-- **Database (1000 manga)**: ~50 MB
-- **Per image**: 200 KB - 2 MB
+- **Empty site**: 500 MB
+- **100 manga**: ~100 MB
+- **1000 manga**: ~500 MB
+
+Each manga image is usually 200 KB - 2 MB.
 
 ---
 
-See [Installation Guide](installation.md) to get started.
+**Don't have hosting yet?** Ask your hosting provider if they support PHP 8.0 and MySQL.
 
 [← Back](installation.md)
+
