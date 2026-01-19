@@ -1,0 +1,22 @@
+root: ./
+
+structure:
+  readme: ./README.md
+  summary: ./SUMMARY.md
+
+title: MangaReader Pro Documentation
+description: Complete documentation for MangaReader Pro
+author: MangaReader Pro Team
+language: en
+
+plugins:
+  - search
+  - back-to-top
+  - expandable-chapters
+  - sitemap
+
+output:
+  web:
+    template: modern
+    styles:
+      website: ./styles.css
